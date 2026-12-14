@@ -1,0 +1,7 @@
+streamlit
+torch
+colpali-engine
+qdrant-client
+google-genai
+pdf2image
+pillow
