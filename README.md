@@ -76,7 +76,7 @@ The embeddings are generated in the notebook. The app loads ColPali to encode qu
    GEMINI_API_KEY = "your-gemini-api-key"
    ```
 
-3. Add your own PDF files, then run the notebook to generate the embeddings and fill your Qdrant collection.
+3. Add your own PDF files, then run the notebook. It saves page images to a `pdf_images/` folder, generates the embeddings and fills your Qdrant collection. Keep the `pdf_images/` folder next to `app.py`, because the app loads the source pages from it.
 
 4. Start the app:
    ```
